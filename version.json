@@ -1,1 +1,1 @@
-{"code": 52, "name": "7.3", "notes": "Le bandeau des chaînes affiche le programme en cours et le suivant. OK affiche de nouveau seulement le nom. Reconnexion immédiate après une coupure."}
+{"code": 53, "name": "7.4", "notes": "Nouveau réglage : Flux stable (HLS), pour les chaînes qui reviennent en arrière après une coupure."}
