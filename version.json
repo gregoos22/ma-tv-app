@@ -1,1 +1,1 @@
-{"code": 46, "name": "6.7", "notes": "Les chaînes restent en direct : retour automatique au direct quand un retard s'accumule."}
+{"code": 47, "name": "6.8", "notes": "Les chaînes rattrapent le direct en douceur, sans rien sauter."}
