@@ -1,1 +1,1 @@
-{"code": 53, "name": "7.4", "notes": "Nouveau réglage : Flux stable (HLS), pour les chaînes qui reviennent en arrière après une coupure."}
+{"code": 54, "name": "7.5", "notes": "Zapper vite n'envoie plus la chaîne dans l'application VLC."}
