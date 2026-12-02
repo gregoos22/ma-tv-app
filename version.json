@@ -1,1 +1,1 @@
-{"code": 62, "name": "8.3", "notes": "Diagnostic des logos : rester appuyé sur OK sur une chaîne, puis Tester le logo."}
+{"code": 63, "name": "8.4", "notes": "Logos : les serveurs d'images hors service sont ignorés tout de suite, les autres logos s'affichent sans attendre."}
